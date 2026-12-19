@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="بلو‌یار؛ راهنمای مستقل آشنایی با خدمات بلوبانک و طرح دعوت دوستان.">
+<title>بلو‌یار | راهنمای آشنایی با بلوبانک</title>
+<style>
+:root{--navy:#102b55;--blue:#1769d2;--pale:#eaf3ff;--ink:#17243a;--muted:#607089;--line:#dce5f0}
+*{box-sizing:border-box}body{margin:0;background:#f5f8fc;color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+.wrap{max-width:900px;margin:auto;padding:22px}.hero{background:linear-gradient(135deg,#102b55,#1769d2);color:white;border-radius:24px;padding:38px 26px;text-align:center}
+.logo{width:64px;height:64px;border-radius:18px;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:34px;font-weight:bold;margin:0 auto 12px}
+h1{margin:0;font-size:36px}.sub{color:#dbeaff;margin:8px 0 0}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:18px}
+.code{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--pale);border:1px dashed #7aa9e8;border-radius:14px;padding:15px 18px;font-size:25px;font-weight:bold;letter-spacing:2px;color:var(--navy)}
+button,.btn{border:0;border-radius:11px;background:var(--blue);color:#fff;padding:11px 17px;font-size:15px;cursor:pointer;text-decoration:none;display:inline-block}
+.secondary{background:var(--navy)}.muted{color:var(--muted);font-size:13px}.steps{padding-right:22px}.steps li{margin:9px 0}
+.notice{background:#fff8e8;border-right:4px solid #d99a22;padding:12px 15px;border-radius:9px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:25px}
+@media(max-width:560px){h1{font-size:29px}.wrap{padding:13px}.hero{padding:30px 17px}.code{font-size:21px}}
+</style></head>
+<body><main class="wrap">
+<section class="hero"><div class="logo">B</div><h1>بلو‌یار</h1><p class="sub">راهنمای مستقل آشنایی با بلوبانک</p></section>
+<section class="card">
+<h2>قصد افتتاح حساب در بلوبانک را داری؟</h2>
+<p>پیش از شروع، شرایط و ضوابط روز بلوبانک را از مسیرهای رسمی بررسی کن. اگر تصمیم به افتتاح حساب گرفتی، کد معرف زیر را در محل مربوط در فرایند ثبت‌نام وارد کن.</p>
+<div class="code"><span id="refcode">ML5NPI</span><button onclick="copyCode()">کپی کد</button></div>
+<p id="copied" class="muted" aria-live="polite"></p>
+</section>
+<section class="card"><h2>چطور اقدام کنی؟</h2>
+<ol class="steps"><li>اپلیکیشن بلوبانک را فقط از وب‌سایت یا فروشگاه‌های معتبر معرفی‌شده توسط خود بلو دریافت کن.</li>
+<li>شرایط طرح دعوت دوستان و مبلغ و مدت اعتبار پاداش را در اپلیکیشن یا اطلاعیه رسمی روز بررسی کن.</li>
+<li>اگر واجد شرایط بودی و قصد افتتاح حساب داشتی، کد معرف <b>ML5NPI</b> را در مرحله مربوط وارد کن.</li>
+<li>مراحل احراز هویت و افتتاح حساب را شخصاً و با اطلاعات واقعی خودت تکمیل کن.</li></ol>
+</section>
+<section class="card"><h2>شفافیت درباره پاداش</h2>
+<p>مبلغ پاداش، شرایط دریافت، محدودیت‌ها و زمان پرداخت ممکن است تغییر کند. هیچ مبلغی در این صفحه تضمین نمی‌شود. ملاک نهایی، شرایط جاری اعلام‌شده از سوی بلوبانک و تأیید افتتاح حساب موفق است.</p>
+<div class="notice">بلو‌یار رسانه‌ای مستقل برای معرفی و آموزش است و نماینده، شعبه یا شریک رسمی بلوبانک نیست. استفاده از کد اختیاری است.</div>
+</section>
+<section class="card"><h2>امنیت مهم است</h2><p>برای افتتاح حساب، رمز، کد پیامکی، اطلاعات کارت یا اطلاعات ورودت را در اختیار هیچ فرد یا صفحه‌ای قرار نده. بلو‌یار هیچ‌کدام از این اطلاعات را درخواست نمی‌کند.</p></section>
+<footer>بلو‌یار | راهنمای مستقل کاربران<br>کد معرف معرفی‌شده: ML5NPI</footer>
+</main>
+<script>
+function copyCode(){const c=document.getElementById('refcode').textContent; if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(c).then(()=>document.getElementById('copied').textContent='کد کپی شد.').catch(()=>document.getElementById('copied').textContent='کد را دستی انتخاب و کپی کن.')}else{document.getElementById('copied').textContent='کد را دستی انتخاب و کپی کن.'}}
+</script></body></html>
